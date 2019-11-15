@@ -6,26 +6,26 @@ DE JESUS, Jethro, Mohamed-Ziri, MICHEL, Nathan, MIDARYAN, Vincent
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Project description in english
+## Project description in English
 
-Given how widespread the use of mobile devices has become in the last two decades, the video game industry was in its turn transformed by becoming more focused on handheld gaming, also called “casual” gaming for its portable and light nature.
-The goal of our project is to create a 2D “shoot them up” style video game, akin to games you’d find in consoles in the 80’s or 90’s, which could entertain both a younger and older generation of gamers.
+Given how widespread the use of mobile devices has become in the last two decades, the video game industry was in turn transformed by becoming more focused on handheld gaming, also called “casual” gaming for its portable and light nature.
+The goal of our project is to create a 2D “shoot them up” style video game, akin to games you’d find in consoles in the ’80s or ’90s, which could entertain both a younger and older generation of gamers.
 
 ### Our game:
 
-|have several visual effects and background musics to keep the users mesmerized|!wiki1.jpg!|
-|have several different modes to keep the players entertained|!wiki2.jpg!|
-|implements a high score system so that players keep challenging themselves|!wiki3.jpg!|
-|inspired from a retro shooting game like Space Invaders to welcome older generation of gamers|!wiki4.jpg!|
+* Have several visual effects and background music to keep the users mesmerized
+* Have several different modes to keep the players entertained
+* Implements a high score system so that players keep challenging themselves
+* Inspired from a retro shooting game like Space Invaders to welcome an older generation of gamers
 
 ### Features of our game:
 
 * There are several available modes like Arcade mode and Mission mode
 * The application records the 3 best scores in Arcade mode
 * The player can choose the difficulty level in Arcade mode
-* Mission mode has several level and an increasing difficulty in each level
+* Mission mode has several levels and an increasing difficulty in each level
 * The player can choose his ship avatar
-* Visual effects and different background musics are implemented
+* Visual effects and different background music are implemented
 * The user can pause the game and he can then either quit, restart or resume the game
 * The player ship shoots when the screen is touched
 * The game has several different kinds of enemies with different health values
@@ -33,7 +33,7 @@ The goal of our project is to create a 2D “shoot them up” style video game, 
 * The Boss can appear in a specific planet in the Mission mode
 * Different kinds of bonuses can spawn
 * The user has life points depending on the planet’s level in Mission mode
-* When player is hit, he loses a life and invincible for 0.5 sec.
+* When a player is hit, he loses a life and invincible for 0.5 sec.
 * Score is displayed
 * When the player loses, game over scene will be called with an option to either restart or quit the game
 * When the player wins, it displays the score and an option to either restart, quit or proceed to the next level.
