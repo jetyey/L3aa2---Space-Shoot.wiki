@@ -51,10 +51,10 @@ Le but de notre projet est de créer un jeu vidéo 2D de style "Shoot them up" s
 
 ### Notre jeu:
 
-|possède plusieurs effets visuels et musiques pour passionner le joueur|!wiki1.jpg!|
-|possède différents modes de jeu dans le but de proposer plusieurs façon de jouer au joueur|!wiki2.jpg!|
-|dispose d'un système de "High Score" pour donner un défi constant au joueur|!wiki3.jpg!|
-|est inspiré de jeux vidéos rétro comme Space Invaders pour intéresser d'anciennes générations de joueurs|!wiki4.jpg!|
+* Possède plusieurs effets visuels et musiques pour passionner le joueur
+* Possède différents modes de jeu dans le but de proposer plusieurs façon de jouer au joueur
+* Dispose d'un système de "High Score" pour donner un défi constant au joueur
+* Inspiré de jeux vidéos rétro comme Space Invaders pour intéresser d'anciennes générations de joueurs
 
 ### Caractéristiques de notre jeu:
 
